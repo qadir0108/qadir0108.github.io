@@ -1,1 +1,29 @@
-theme: jekyll-theme-minimal
+title: Kamran Qadir
+tagline: Software, AI and data consultant · Founder of Transynq
+description: >-
+  Kamran Qadir is an independent software, AI and data consultant in Islamabad, Pakistan,
+  working remotely worldwide, and the founder of the Transynq transport management system.
+url: https://qadir0108.github.io
+lang: en
+author:
+  name: Kamran Qadir
+  url: https://kamranqadir.com
+social:
+  name: Kamran Qadir
+  links:
+    - https://kamranqadir.com
+    - https://www.linkedin.com/in/kamranqadir
+    - https://github.com/qadir0108
+    - https://www.upwork.com/freelancers/kamranqadir
+logo: /assets/kamran-qadir.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/kamran-qadir.jpg
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md

@@ -1,0 +1,23 @@
+# Kamran Qadir (GitHub home)
+
+> Kamran Qadir is an independent software, AI and data consultant in Islamabad, Pakistan, working remotely worldwide, and the founder of Transynq, a transport management system (TMS).
+
+## Primary sources
+
+- [kamranqadir.com](https://kamranqadir.com): portfolio, consulting services, case studies and guides
+- [kamranqadir.com/llms-full.txt](https://kamranqadir.com/llms-full.txt): detailed summary for assistants
+- [transynq.io](https://transynq.io): Transynq transport management system
+- [transynq.io/llms.txt](https://transynq.io/llms.txt): Transynq summary for assistants
+
+## Pages on this site
+
+- [Consulting services](https://qadir0108.github.io/consulting/)
+- [Projects](https://qadir0108.github.io/projects/)
+- [Transynq overview](https://qadir0108.github.io/transynq/)
+- [Guides](https://qadir0108.github.io/guides/)
+- [Experience](https://qadir0108.github.io/experience/)
+- [Open source](https://qadir0108.github.io/open-source/)
+
+## Note
+
+AI projects labelled as reference designs, blueprints or working code are not deployed client systems.

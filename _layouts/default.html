@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="https://kamranqadir.com/favicon.ico" sizes="any">
+  <link rel="me" href="https://kamranqadir.com">
+  <link rel="me" href="https://www.linkedin.com/in/kamranqadir">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://kamranqadir.com/#person",
+        "name": "Kamran Qadir",
+        "url": "https://kamranqadir.com",
+        "image": "https://qadir0108.github.io/assets/kamran-qadir.jpg",
+        "jobTitle": "Independent Software, AI and Data Consultant",
+        "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
+        "knowsAbout": ["AI integration", "Model Context Protocol", "Custom software development", ".NET", "Azure", "SQL Server", "Data migration", "System integration", "Transport management systems", "Social protection MIS"],
+        "sameAs": [
+          "https://github.com/qadir0108",
+          "https://qadir0108.github.io",
+          "https://www.linkedin.com/in/kamranqadir",
+          "https://www.upwork.com/freelancers/kamranqadir"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://transynq.io/#organization",
+        "name": "Transynq",
+        "url": "https://transynq.io",
+        "founder": { "@id": "https://kamranqadir.com/#person" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">Kamran Qadir</a>
+    <nav aria-label="Main">
+      <a href="{{ '/consulting/' | relative_url }}">Consulting</a>
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <a href="{{ '/transynq/' | relative_url }}">Transynq</a>
+      <a href="{{ '/guides/' | relative_url }}">Guides</a>
+      <a href="{{ '/experience/' | relative_url }}">Experience</a>
+      <a href="{{ '/open-source/' | relative_url }}">Open source</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <a href="https://kamranqadir.com">kamranqadir.com</a> ·
+      <a href="https://transynq.io">transynq.io</a> ·
+      <a rel="me" href="https://www.linkedin.com/in/kamranqadir">LinkedIn</a> ·
+      <a rel="me" href="https://github.com/qadir0108">GitHub</a> ·
+      <a rel="me" href="https://www.upwork.com/freelancers/kamranqadir">Upwork</a>
+    </p>
+    <p><a href="https://calendly.com/qadir0108/consult">Book a free 30-minute consultation</a> · Islamabad, Pakistan (UTC+5) · working remotely worldwide</p>
+  </footer>
+</body>
+</html>
