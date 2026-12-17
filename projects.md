@@ -38,4 +38,4 @@ These are designs, blueprints and working code. They are **not deployed client s
 | [Social protection grievance redress](https://kamranqadir.com/projects/social-protection-grm-autopilot) | Grievance triage and payment reconciliation blueprint; officers decide every case | [GitHub](https://github.com/qadir0108/social-protection-grm-autopilot) | [Solution design](https://kamranqadir.com/projects/social-protection-grm-autopilot/design) |
 | [Telecom BSS/OSS order-to-activation](https://kamranqadir.com/projects/telecom-bss-oss-autopilot) | Order-to-activation and revenue assurance blueprint on TM Forum API shapes | [GitHub](https://github.com/qadir0108/telecom-bss-oss-autopilot) | [Solution design](https://kamranqadir.com/projects/telecom-bss-oss-autopilot/design) |
 
-Have a similar problem? [Book a consultation](https://calendly.com/qadir0108/consult).
+Have a similar problem? [Book a consultation](https://calendly.com/kamranqadir/30min).

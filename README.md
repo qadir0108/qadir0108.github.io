@@ -19,4 +19,4 @@ Independent **software, AI and data consultant** in Islamabad, Pakistan, working
 
 ## Contact
 
-[Book a free 30-minute consultation](https://calendly.com/qadir0108/consult) · [LinkedIn](https://www.linkedin.com/in/kamranqadir) · [Upwork](https://www.upwork.com/freelancers/kamranqadir)
+[Book a free 30-minute consultation](https://calendly.com/kamranqadir/30min) · [LinkedIn](https://www.linkedin.com/in/kamranqadir) · [Upwork](https://www.upwork.com/freelancers/kamranqadir)

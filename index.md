@@ -14,7 +14,7 @@ I am an independent **software, AI and data consultant** based in Islamabad, Pak
 
 - **Portfolio and consulting:** [kamranqadir.com](https://kamranqadir.com)
 - **My product:** [Transynq transport management system](https://transynq.io)
-- **Talk to me:** [book a free 30-minute consultation](https://calendly.com/qadir0108/consult) or [send a project brief](https://kamranqadir.com/#contact)
+- **Talk to me:** [book a free 30-minute consultation](https://calendly.com/kamranqadir/30min) or [send a project brief](https://kamranqadir.com/#contact)
 
 ## What I help with
 

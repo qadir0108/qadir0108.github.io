@@ -80,4 +80,4 @@ I keep a sourced view of [consulting demand for 2027 and beyond](https://kamranq
 
 ## Start a conversation
 
-[Book a free 30-minute call](https://calendly.com/qadir0108/consult), read the [consulting FAQ](https://kamranqadir.com/consulting#faq) or [send a project brief](https://kamranqadir.com/#contact).
+[Book a free 30-minute call](https://calendly.com/kamranqadir/30min), read the [consulting FAQ](https://kamranqadir.com/consulting#faq) or [send a project brief](https://kamranqadir.com/#contact).
